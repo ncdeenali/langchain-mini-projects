@@ -1,0 +1,9 @@
+langchain
+langchain-core
+langchain-community
+langchain-ollama
+ddgs
+playwright
+beautifulsoup4
+readability-lxml
+lxml_html_clean
